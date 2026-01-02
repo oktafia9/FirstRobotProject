@@ -1,0 +1,1237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4 (Python 3.14.2 on darwin)" generated="2025-12-29T14:33:58.940791" rpa="false" schemaversion="5">
+<suite id="s1" name="FirstRobotProject" source="/Users/oktafiasutanti/FirstRobotProject">
+<suite id="s1-s1" name="Android Fnb" source="/Users/oktafiasutanti/FirstRobotProject/android_fnb.robot">
+<test id="s1-s1-t1" name="Open the application" line="6">
+<kw name="Open Test Application" owner="redources_android_fnb">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>${APPIUM SERVER URL}/wd/hub</arg>
+<arg>automationName=${ANDROID_AUTOMATION_NAME}</arg>
+<arg>platformName=${ANDROID_PLATFORM_NAME}</arg>
+<arg>app=${ANDROID_APP}</arg>
+<arg>deviceName=${ANDROID_DEVICENAME}</arg>
+<arg>autoGrantPermissions=${AUTO_GRANT_PERMISSIONS}</arg>
+<arg>noreset=${True}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2025-12-29T14:33:59.061501" elapsed="7.452614"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:34:11.516607" level="INFO">Slept 5 seconds.</msg>
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:34:06.514924" elapsed="5.002773"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:33:59.061013" elapsed="12.457365"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:34:21.521934" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:34:11.519300" elapsed="10.003139"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:33:59.059589" elapsed="22.463778"/>
+</test>
+<test id="s1-s1-t2" name="Input username and password" line="10">
+<kw name="Validates Input Username and Password" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:34:22.003717" level="INFO">xpath criteria: //android.widget.EditText[@resource-id="com.hellobill.fnblite.dev:id/etUsername"]</msg>
+<arg>${inputUsername}</arg>
+<arg>10s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:34:21.531093" elapsed="0.473304"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:34:22.127808" level="INFO">xpath criteria: //android.widget.EditText[@resource-id="com.hellobill.fnblite.dev:id/etPassword"]</msg>
+<arg>${inputPassword}</arg>
+<arg>10s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:34:22.005137" elapsed="0.123085"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2025-12-29T14:34:22.132447" level="INFO">Typing text 'hbsupport' into text field '//android.widget.EditText[@resource-id="com.hellobill.fnblite.dev:id/etUsername"]'</msg>
+<msg time="2025-12-29T14:34:22.293585" level="INFO">xpath criteria: //android.widget.EditText[@resource-id="com.hellobill.fnblite.dev:id/etUsername"]</msg>
+<arg>${inputUsername}</arg>
+<arg>hbsupport</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:34:22.128724" elapsed="0.165442"/>
+</kw>
+<kw name="Input Password" owner="AppiumLibrary">
+<msg time="2025-12-29T14:34:22.298816" level="INFO">Typing password into text field '//android.widget.EditText[@resource-id="com.hellobill.fnblite.dev:id/etPassword"]'</msg>
+<msg time="2025-12-29T14:34:23.461575" level="INFO">xpath criteria: //android.widget.EditText[@resource-id="com.hellobill.fnblite.dev:id/etPassword"]</msg>
+<arg>${inputPassword}</arg>
+<arg>Prominensa2014</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:34:22.294690" elapsed="1.167638"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:34:23.467260" level="INFO">Clicking element '//android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnLogin"]'.</msg>
+<msg time="2025-12-29T14:34:24.163957" level="INFO">xpath criteria: //android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnLogin"]</msg>
+<arg>${buttonLogin}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:34:23.463092" elapsed="0.701178"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:34:21.530526" elapsed="2.634002"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:34:34.167238" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:34:24.165278" elapsed="10.002831"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:34:21.527555" elapsed="12.642025"/>
+</test>
+<test id="s1-s1-t3" name="Select branch" line="14">
+<kw name="Validates Select Branch" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:34:34.455243" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvBranchName" and @text="Demo Event HelloBIll"]</msg>
+<arg>${branchDemoEventHelloBill}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:34:34.182095" elapsed="0.273844"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:34:34.460361" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvBranchName" and @text="Demo Event HelloBIll"]'.</msg>
+<msg time="2025-12-29T14:34:34.732229" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvBranchName" and @text="Demo Event HelloBIll"]</msg>
+<arg>${branchDemoEventHelloBill}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:34:34.456666" elapsed="0.276273"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:35:14.737155" level="INFO">Slept 40 seconds.</msg>
+<arg>40s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:34:34.733678" elapsed="40.004094"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:34:34.180943" elapsed="40.557224"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:35:24.740659" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:35:14.739085" elapsed="10.002516"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:34:34.175415" elapsed="50.567582"/>
+</test>
+<test id="s1-s1-t4" name="Manual Clock In" line="18">
+<kw name="Validates Input Pin Page" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:24.939374" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvEnterYourPIN"]</msg>
+<arg>${inputPin}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:24.756825" elapsed="0.183052"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:35:24.756184" elapsed="0.184023"/>
+</kw>
+<kw name="Validates Clock In Page" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:25.219355" level="INFO">xpath criteria: //android.widget.ImageView[@resource-id="com.hellobill.fnblite.dev:id/iv_clock_in_out"]</msg>
+<arg>${buttonClockIn}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:24.941949" elapsed="0.277947"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:25.224357" level="INFO">Clicking element '//android.widget.ImageView[@resource-id="com.hellobill.fnblite.dev:id/iv_clock_in_out"]'.</msg>
+<msg time="2025-12-29T14:35:25.462218" level="INFO">xpath criteria: //android.widget.ImageView[@resource-id="com.hellobill.fnblite.dev:id/iv_clock_in_out"]</msg>
+<arg>${buttonClockIn}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:35:25.220443" elapsed="0.242391"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:35:24.941105" elapsed="0.522233"/>
+</kw>
+<kw name="Validates Input Pin Clock in" owner="redources_android_fnb">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-12-29T14:35:25.466642" level="INFO">${digits} = ['0', '0', '0', '0', '0', '0']</msg>
+<var>${digits}</var>
+<arg>list(str('${pin}'))</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-12-29T14:35:25.465255" elapsed="0.001547"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:35:25.468491" level="INFO">${current_locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<var>${current_locator}</var>
+<arg>${pinButtonTemplate}</arg>
+<arg>{angka}</arg>
+<arg>${number}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:35:25.467880" elapsed="0.000765"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:27.009605" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:25.468967" elapsed="1.541310"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:27.014860" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]'.</msg>
+<msg time="2025-12-29T14:35:27.312133" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:35:27.011016" elapsed="0.301824"/>
+</kw>
+<var name="${number}">0</var>
+<status status="PASS" start="2025-12-29T14:35:25.467584" elapsed="1.845723"/>
+</iter>
+<iter>
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:35:27.315213" level="INFO">${current_locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<var>${current_locator}</var>
+<arg>${pinButtonTemplate}</arg>
+<arg>{angka}</arg>
+<arg>${number}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:35:27.314583" elapsed="0.000750"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:28.025410" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:27.315531" elapsed="0.710434"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:28.029664" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]'.</msg>
+<msg time="2025-12-29T14:35:28.255426" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:35:28.026519" elapsed="0.229555"/>
+</kw>
+<var name="${number}">0</var>
+<status status="PASS" start="2025-12-29T14:35:27.313953" elapsed="0.942598"/>
+</iter>
+<iter>
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:35:28.258441" level="INFO">${current_locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<var>${current_locator}</var>
+<arg>${pinButtonTemplate}</arg>
+<arg>{angka}</arg>
+<arg>${number}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:35:28.257784" elapsed="0.000781"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:28.833817" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:28.258782" elapsed="0.575714"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:28.839669" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]'.</msg>
+<msg time="2025-12-29T14:35:29.060506" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:35:28.835378" elapsed="0.225853"/>
+</kw>
+<var name="${number}">0</var>
+<status status="PASS" start="2025-12-29T14:35:28.257152" elapsed="0.804574"/>
+</iter>
+<iter>
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:35:29.063642" level="INFO">${current_locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<var>${current_locator}</var>
+<arg>${pinButtonTemplate}</arg>
+<arg>{angka}</arg>
+<arg>${number}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:35:29.062796" elapsed="0.001011"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:29.638774" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:29.064073" elapsed="0.575424"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:29.643974" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]'.</msg>
+<msg time="2025-12-29T14:35:29.796003" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:35:29.640267" elapsed="0.156393"/>
+</kw>
+<var name="${number}">0</var>
+<status status="PASS" start="2025-12-29T14:35:29.062167" elapsed="0.734835"/>
+</iter>
+<iter>
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:35:29.798961" level="INFO">${current_locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<var>${current_locator}</var>
+<arg>${pinButtonTemplate}</arg>
+<arg>{angka}</arg>
+<arg>${number}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:35:29.797974" elapsed="0.001220"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:30.393777" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:29.799524" elapsed="0.594994"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:30.399251" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]'.</msg>
+<msg time="2025-12-29T14:35:30.582212" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:35:30.395288" elapsed="0.187700"/>
+</kw>
+<var name="${number}">0</var>
+<status status="PASS" start="2025-12-29T14:35:29.797382" elapsed="0.786068"/>
+</iter>
+<iter>
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:35:30.585527" level="INFO">${current_locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<var>${current_locator}</var>
+<arg>${pinButtonTemplate}</arg>
+<arg>{angka}</arg>
+<arg>${number}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:35:30.584672" elapsed="0.001072"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:31.170811" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:30.586111" elapsed="0.585339"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:31.175953" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]'.</msg>
+<msg time="2025-12-29T14:35:31.396388" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:35:31.171988" elapsed="0.225151"/>
+</kw>
+<var name="${number}">0</var>
+<status status="PASS" start="2025-12-29T14:35:30.583964" elapsed="0.813620"/>
+</iter>
+<var>${number}</var>
+<value>@{digits}</value>
+<status status="PASS" start="2025-12-29T14:35:25.467035" elapsed="5.930785"/>
+</for>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:35:36.400691" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:35:31.398429" elapsed="5.002773"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:36.540714" level="INFO">xpath criteria: //android.widget.Button[@resource-id="android:id/button1" and @text="OK"]</msg>
+<arg>${confirmOK}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:36.403243" elapsed="0.137994"/>
+</kw>
+<msg time="2025-12-29T14:35:36.541775" level="INFO">${confirmPrint} = True</msg>
+<var>${confirmPrint}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${confirmOK}</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-12-29T14:35:36.401805" elapsed="0.140082"/>
+</kw>
+<if>
+<branch type="IF" condition="${confirmPrint}">
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:36.547201" level="INFO">Clicking element '//android.widget.Button[@resource-id="android:id/button1" and @text="OK"]'.</msg>
+<msg time="2025-12-29T14:35:36.693765" level="INFO">xpath criteria: //android.widget.Button[@resource-id="android:id/button1" and @text="OK"]</msg>
+<arg>${confirmOK}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:35:36.543167" elapsed="0.151230"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:35:36.542481" elapsed="0.152374"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<arg>Pop-up tidak muncul, lanjut ke proses selanjutnya.</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-12-29T14:35:36.695877" elapsed="0.000211"/>
+</kw>
+<status status="NOT RUN" start="2025-12-29T14:35:36.695087" elapsed="0.001117"/>
+</branch>
+<status status="PASS" start="2025-12-29T14:35:36.542313" elapsed="0.153960"/>
+</if>
+<arg>000000</arg>
+<doc>Memasukkan PIN angka demi angka secara dinamis.</doc>
+<status status="PASS" start="2025-12-29T14:35:25.464398" elapsed="11.232000"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:35:46.698524" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:35:36.696797" elapsed="10.002609"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:35:24.749705" elapsed="21.951204"/>
+</test>
+<test id="s1-s1-t5" name="Manual Pin Absence" line="24">
+<kw name="Validates Input Pin Page" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:46.978926" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvEnterYourPIN"]</msg>
+<arg>${inputPin}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:46.712118" elapsed="0.267415"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:35:46.711459" elapsed="0.268565"/>
+</kw>
+<kw name="Validates Input Pin After Clock in" owner="redources_android_fnb">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-12-29T14:35:46.983320" level="INFO">${digits} = ['0', '0', '0', '0', '0', '0']</msg>
+<var>${digits}</var>
+<arg>list(str('${pin}'))</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-12-29T14:35:46.982189" elapsed="0.001320"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:35:46.985049" level="INFO">${current_locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<var>${current_locator}</var>
+<arg>${pinButtonTemplate}</arg>
+<arg>{angka}</arg>
+<arg>${number}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:35:46.984529" elapsed="0.000688"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:47.117311" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:46.985506" elapsed="0.132442"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:47.123174" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]'.</msg>
+<msg time="2025-12-29T14:35:47.374884" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:35:47.118782" elapsed="0.256721"/>
+</kw>
+<var name="${number}">0</var>
+<status status="PASS" start="2025-12-29T14:35:46.984235" elapsed="0.391738"/>
+</iter>
+<iter>
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:35:47.377973" level="INFO">${current_locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<var>${current_locator}</var>
+<arg>${pinButtonTemplate}</arg>
+<arg>{angka}</arg>
+<arg>${number}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:35:47.377224" elapsed="0.000905"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:48.054046" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:47.378419" elapsed="0.676168"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:48.059142" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]'.</msg>
+<msg time="2025-12-29T14:35:48.312782" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:35:48.055233" elapsed="0.258224"/>
+</kw>
+<var name="${number}">0</var>
+<status status="PASS" start="2025-12-29T14:35:47.376522" elapsed="0.937382"/>
+</iter>
+<iter>
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:35:48.316125" level="INFO">${current_locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<var>${current_locator}</var>
+<arg>${pinButtonTemplate}</arg>
+<arg>{angka}</arg>
+<arg>${number}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:35:48.315069" elapsed="0.001206"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:49.034087" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:48.316536" elapsed="0.718262"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:49.039550" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]'.</msg>
+<msg time="2025-12-29T14:35:49.300450" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:35:49.035701" elapsed="0.265397"/>
+</kw>
+<var name="${number}">0</var>
+<status status="PASS" start="2025-12-29T14:35:48.314455" elapsed="0.987138"/>
+</iter>
+<iter>
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:35:49.303599" level="INFO">${current_locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<var>${current_locator}</var>
+<arg>${pinButtonTemplate}</arg>
+<arg>{angka}</arg>
+<arg>${number}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:35:49.302840" elapsed="0.000890"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:49.996362" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:49.303973" elapsed="0.693048"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:50.002498" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]'.</msg>
+<msg time="2025-12-29T14:35:50.265036" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:35:49.997757" elapsed="0.267984"/>
+</kw>
+<var name="${number}">0</var>
+<status status="PASS" start="2025-12-29T14:35:49.302149" elapsed="0.964044"/>
+</iter>
+<iter>
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:35:50.268219" level="INFO">${current_locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<var>${current_locator}</var>
+<arg>${pinButtonTemplate}</arg>
+<arg>{angka}</arg>
+<arg>${number}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:35:50.267421" elapsed="0.000943"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:51.037658" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:50.268618" elapsed="0.769548"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:51.045374" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]'.</msg>
+<msg time="2025-12-29T14:35:51.348902" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:35:51.038718" elapsed="0.310992"/>
+</kw>
+<var name="${number}">0</var>
+<status status="PASS" start="2025-12-29T14:35:50.266774" elapsed="1.083456"/>
+</iter>
+<iter>
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:35:51.352149" level="INFO">${current_locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<var>${current_locator}</var>
+<arg>${pinButtonTemplate}</arg>
+<arg>{angka}</arg>
+<arg>${number}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:35:51.351399" elapsed="0.000880"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:52.050312" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:35:51.352537" elapsed="0.698331"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:35:52.055306" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]'.</msg>
+<msg time="2025-12-29T14:35:52.296437" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv0"]</msg>
+<arg>${current_locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:35:52.051398" elapsed="0.245732"/>
+</kw>
+<var name="${number}">0</var>
+<status status="PASS" start="2025-12-29T14:35:51.350804" elapsed="0.946754"/>
+</iter>
+<var>${number}</var>
+<value>@{digits}</value>
+<status status="PASS" start="2025-12-29T14:35:46.983724" elapsed="5.314000"/>
+</for>
+<arg>000000</arg>
+<doc>Memasukkan PIN angka demi angka secara dinamis.</doc>
+<status status="PASS" start="2025-12-29T14:35:46.981285" elapsed="5.316694"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:36:02.300815" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:35:52.298677" elapsed="10.002739"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:35:46.707088" elapsed="15.595114"/>
+</test>
+<test id="s1-s1-t6" name="Select Table for Order" line="29">
+<kw name="Validates Type Order Page" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:02.488923" level="INFO">xpath criteria: //android.widget.LinearLayout[@resource-id="com.hellobill.fnblite.dev:id/llDineIn"]</msg>
+<arg>${dineInMenu}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:36:02.314216" elapsed="0.175404"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:02.494230" level="INFO">Clicking element '//android.widget.LinearLayout[@resource-id="com.hellobill.fnblite.dev:id/llDineIn"]'.</msg>
+<msg time="2025-12-29T14:36:02.706454" level="INFO">xpath criteria: //android.widget.LinearLayout[@resource-id="com.hellobill.fnblite.dev:id/llDineIn"]</msg>
+<arg>${dineInMenu}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:36:02.490332" elapsed="0.216877"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:36:02.313502" elapsed="0.394277"/>
+</kw>
+<kw name="Validates Select Table" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:04.318559" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvTitle" and @text="Dine In"]
+xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvTitle" and @text="Dine In"]</msg>
+<arg>${tableList}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:36:02.709451" elapsed="1.609631"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:36:04.321156" level="INFO">${locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvTableNumber" and @text="Table 01"]</msg>
+<var>${locator}</var>
+<arg>${selectTable}</arg>
+<arg>%s</arg>
+<arg>${no_meja}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:36:04.319779" elapsed="0.001623"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:04.533579" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvTableNumber" and @text="Table 01"]</msg>
+<arg>${locator}</arg>
+<arg>10s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:36:04.321691" elapsed="0.212663"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:04.538825" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvTableNumber" and @text="Table 01"]'.</msg>
+<msg time="2025-12-29T14:36:04.783663" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvTableNumber" and @text="Table 01"]</msg>
+<arg>${locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:36:04.534844" elapsed="0.249550"/>
+</kw>
+<arg>01</arg>
+<status status="PASS" start="2025-12-29T14:36:02.708655" elapsed="2.076198"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:36:14.788644" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:36:04.785814" elapsed="10.003772"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:36:02.308481" elapsed="12.482622"/>
+</test>
+<test id="s1-s1-t7" name="Input Number of Guests" line="34">
+<kw name="Validates Input Guest Number" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:15.044130" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tv_title" and @text="Number of Customer"]</msg>
+<arg>${inputNumberofGuest}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:36:14.804178" elapsed="0.240505"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:36:15.046413" level="INFO">${locator} = //android.widget.TextView[@text="2"]</msg>
+<var>${locator}</var>
+<arg>${inputGuest}</arg>
+<arg>%s</arg>
+<arg>${teks_input}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:36:15.045335" elapsed="0.001253"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:15.224059" level="INFO">xpath criteria: //android.widget.TextView[@text="2"]</msg>
+<arg>${locator}</arg>
+<arg>5s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:36:15.046868" elapsed="0.177870"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:15.229207" level="INFO">Clicking element '//android.widget.TextView[@text="2"]'.</msg>
+<msg time="2025-12-29T14:36:15.977970" level="INFO">xpath criteria: //android.widget.TextView[@text="2"]</msg>
+<arg>${locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:36:15.225312" elapsed="0.752904"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:15.981466" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvConfirm"]'.</msg>
+<msg time="2025-12-29T14:36:16.213655" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvConfirm"]</msg>
+<arg>${buttonConfirmInputGuest}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:36:15.978502" elapsed="0.235644"/>
+</kw>
+<arg>2</arg>
+<status status="PASS" start="2025-12-29T14:36:14.803423" elapsed="1.411188"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:36:26.216786" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:36:16.215388" elapsed="10.002302"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:36:14.798902" elapsed="11.420043"/>
+</test>
+<test id="s1-s1-t8" name="Select Category" line="38">
+<kw name="Validates Click Category" owner="redources_android_fnb">
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:36:26.232081" level="INFO">${locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvCategoryName" and @text="Dessert"]</msg>
+<var>${locator}</var>
+<arg>${inputCategory}</arg>
+<arg>%s</arg>
+<arg>${category_name}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:36:26.231439" elapsed="0.000834"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:26.457671" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvCategoryName" and @text="Dessert"]</msg>
+<arg>${locator}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:36:26.232518" elapsed="0.225732"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:26.462786" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvCategoryName" and @text="Dessert"]'.</msg>
+<msg time="2025-12-29T14:36:26.798560" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvCategoryName" and @text="Dessert"]</msg>
+<arg>${locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:36:26.458718" elapsed="0.340503"/>
+</kw>
+<arg>Dessert</arg>
+<status status="PASS" start="2025-12-29T14:36:26.230566" elapsed="0.569242"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:36:36.802161" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:36:26.800575" elapsed="10.002439"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:36:26.226558" elapsed="10.577725"/>
+</test>
+<test id="s1-s1-t9" name="Select Item" line="42">
+<kw name="Validates Add Item" owner="redources_android_fnb">
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:36:36.820435" level="INFO">${locator_klik} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvNama" and @text="Coco Banana Fritter"]</msg>
+<var>${locator_klik}</var>
+<arg>${addItemToCart}</arg>
+<arg>%s</arg>
+<arg>${nama_item}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:36:36.819961" elapsed="0.000619"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:37.285844" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvNama" and @text="Coco Banana Fritter"]</msg>
+<arg>${locator_klik}</arg>
+<arg>20s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:36:36.820846" elapsed="0.465632"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:37.290871" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvNama" and @text="Coco Banana Fritter"]'.</msg>
+<msg time="2025-12-29T14:36:37.675622" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvNama" and @text="Coco Banana Fritter"]</msg>
+<arg>${locator_klik}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:36:37.287118" elapsed="0.389145"/>
+</kw>
+<arg>Coco Banana Fritter</arg>
+<status status="PASS" start="2025-12-29T14:36:36.819282" elapsed="0.857526"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:36:47.680255" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:36:37.677827" elapsed="10.003374"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:36:36.810826" elapsed="10.871328"/>
+</test>
+<test id="s1-s1-t10" name="Click Back Order Page" line="46">
+<kw name="Validates Back Page" owner="redources_android_fnb">
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:47.698590" level="INFO">Clicking element '//android.widget.LinearLayout[@resource-id="com.hellobill.fnblite.dev:id/llActionLeft"]'.</msg>
+<msg time="2025-12-29T14:36:47.961551" level="INFO">xpath criteria: //android.widget.LinearLayout[@resource-id="com.hellobill.fnblite.dev:id/llActionLeft"]</msg>
+<arg>${backOrderPage}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:36:47.695849" elapsed="0.266217"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:36:47.695199" elapsed="0.267359"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:36:57.965047" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:36:47.963262" elapsed="10.002698"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:36:47.688967" elapsed="10.278800"/>
+</test>
+<test id="s1-s1-t11" name="Select Category 2" line="50">
+<kw name="Validates Click Category" owner="redources_android_fnb">
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:36:57.979215" level="INFO">${locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvCategoryName" and @text="Fruity Ice Blended"]</msg>
+<var>${locator}</var>
+<arg>${inputCategory}</arg>
+<arg>%s</arg>
+<arg>${category_name}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:36:57.978720" elapsed="0.000777"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:58.315060" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvCategoryName" and @text="Fruity Ice Blended"]</msg>
+<arg>${locator}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:36:57.979822" elapsed="0.335810"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:36:58.320497" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvCategoryName" and @text="Fruity Ice Blended"]'.</msg>
+<msg time="2025-12-29T14:36:58.582538" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvCategoryName" and @text="Fruity Ice Blended"]</msg>
+<arg>${locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:36:58.316352" elapsed="0.266656"/>
+</kw>
+<arg>Fruity Ice Blended</arg>
+<status status="PASS" start="2025-12-29T14:36:57.977978" elapsed="0.605373"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:37:08.585620" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:36:58.584162" elapsed="10.002299"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:36:57.973459" elapsed="10.614435"/>
+</test>
+<test id="s1-s1-t12" name="Select Item 2" line="54">
+<kw name="Validates Add Item" owner="redources_android_fnb">
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:37:08.601510" level="INFO">${locator_klik} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvNama" and @text="Choco Delight"]</msg>
+<var>${locator_klik}</var>
+<arg>${addItemToCart}</arg>
+<arg>%s</arg>
+<arg>${nama_item}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:37:08.600982" elapsed="0.000671"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:37:08.900460" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvNama" and @text="Choco Delight"]</msg>
+<arg>${locator_klik}</arg>
+<arg>20s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:37:08.601891" elapsed="0.299039"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:37:08.905696" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvNama" and @text="Choco Delight"]'.</msg>
+<msg time="2025-12-29T14:37:09.318705" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvNama" and @text="Choco Delight"]</msg>
+<arg>${locator_klik}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:37:08.901470" elapsed="0.417826"/>
+</kw>
+<arg>Choco Delight</arg>
+<status status="PASS" start="2025-12-29T14:37:08.600056" elapsed="0.719687"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:37:19.323460" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:37:09.320571" elapsed="10.003777"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:37:08.594389" elapsed="10.731123"/>
+</test>
+<test id="s1-s1-t13" name="Confirm Order" line="58">
+<kw name="Validates Go to Order Detail" owner="redources_android_fnb">
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:37:19.341392" level="INFO">Clicking element '//android.widget.LinearLayout[@resource-id="com.hellobill.fnblite.dev:id/bottom"]'.</msg>
+<msg time="2025-12-29T14:37:19.595780" level="INFO">xpath criteria: //android.widget.LinearLayout[@resource-id="com.hellobill.fnblite.dev:id/bottom"]</msg>
+<arg>${goToOrderDetail}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:37:19.338493" elapsed="0.257820"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:37:19.337940" elapsed="0.258736"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:37:29.598788" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:37:19.597334" elapsed="10.002381"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:37:19.331913" elapsed="10.269076"/>
+</test>
+<test id="s1-s1-t14" name="Print Order" line="62">
+<kw name="Validates Click Button Print Order" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<arg>${scrollPrintOrder}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:37:29.614020" elapsed="0.285093"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:37:29.904259" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/btnPrintOrder"]'.</msg>
+<msg time="2025-12-29T14:37:30.197833" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/btnPrintOrder"]</msg>
+<arg>${buttonPrintOrder}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:37:29.900044" elapsed="0.298474"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:37:40.201313" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:37:30.199258" elapsed="10.002958"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:37:41.953770" level="INFO">xpath criteria: //android.widget.Button[@resource-id="android:id/button1" and @text="OK"]
+xpath criteria: //android.widget.Button[@resource-id="android:id/button1" and @text="OK"]
+xpath criteria: //android.widget.Button[@resource-id="android:id/button1" and @text="OK"]
+xpath criteria: //android.widget.Button[@resource-id="android:id/button1" and @text="OK"]</msg>
+<arg>${confirmOK}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:37:40.204709" elapsed="1.749741"/>
+</kw>
+<msg time="2025-12-29T14:37:41.954905" level="INFO">${confirmPrint} = True</msg>
+<var>${confirmPrint}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${confirmOK}</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-12-29T14:37:40.203420" elapsed="1.751784"/>
+</kw>
+<if>
+<branch type="IF" condition="${confirmPrint}">
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:37:41.959472" level="INFO">Clicking element '//android.widget.Button[@resource-id="android:id/button1" and @text="OK"]'.</msg>
+<msg time="2025-12-29T14:37:42.146984" level="INFO">xpath criteria: //android.widget.Button[@resource-id="android:id/button1" and @text="OK"]</msg>
+<arg>${confirmOK}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:37:41.956120" elapsed="0.191449"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:37:41.955591" elapsed="0.192305"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<arg>Pop-up tidak muncul, lanjut ke proses selanjutnya.</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-12-29T14:37:42.148685" elapsed="0.000312"/>
+</kw>
+<status status="NOT RUN" start="2025-12-29T14:37:42.148031" elapsed="0.001111"/>
+</branch>
+<status status="PASS" start="2025-12-29T14:37:41.955524" elapsed="0.193692"/>
+</if>
+<status status="PASS" start="2025-12-29T14:37:29.613335" elapsed="12.536155"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:37:52.153491" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:37:42.150340" elapsed="10.004064"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:37:29.608011" elapsed="22.547590"/>
+</test>
+<test id="s1-s1-t15" name="Add discount bill" line="66">
+<kw name="Validates Click Discount" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:37:52.431339" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvDiscount" and @text="Add Discount"]</msg>
+<arg>${buttonAddDiscount}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:37:52.170076" elapsed="0.261837"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:37:52.436517" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvDiscount" and @text="Add Discount"]'.</msg>
+<msg time="2025-12-29T14:37:52.847845" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvDiscount" and @text="Add Discount"]</msg>
+<arg>${buttonAddDiscount}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:37:52.432671" elapsed="0.415896"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:37:52.169141" elapsed="0.679951"/>
+</kw>
+<kw name="Validates Add Discount Bill" owner="redources_android_fnb">
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:37:52.851877" level="INFO">${locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvDiscountName" and @text="Discount Member"]</msg>
+<var>${locator}</var>
+<arg>${addDiscountBill}</arg>
+<arg>%s</arg>
+<arg>${discount_name}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:37:52.851224" elapsed="0.000812"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:37:53.951350" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvDiscountName" and @text="Discount Member"]
+xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvDiscountName" and @text="Discount Member"]</msg>
+<arg>${locator}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:37:52.852291" elapsed="1.099623"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:37:53.956597" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvDiscountName" and @text="Discount Member"]'.</msg>
+<msg time="2025-12-29T14:37:54.281036" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvDiscountName" and @text="Discount Member"]</msg>
+<arg>${locator}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:37:53.952544" elapsed="0.329234"/>
+</kw>
+<arg>Discount Member</arg>
+<status status="PASS" start="2025-12-29T14:37:52.850184" elapsed="1.432189"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:37:59.285936" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:37:54.283101" elapsed="5.003662"/>
+</kw>
+<kw name="Validates Discount Applied" owner="redources_android_fnb">
+<kw name="Replace String" owner="String">
+<msg time="2025-12-29T14:37:59.290272" level="INFO">${locator} = //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvDiscount" and @text="Discount Member"]</msg>
+<var>${locator}</var>
+<arg>${discountApplied}</arg>
+<arg>%s</arg>
+<arg>${discount_name}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-12-29T14:37:59.289694" elapsed="0.000724"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:37:59.570072" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvDiscount" and @text="Discount Member"]</msg>
+<arg>${locator}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:37:59.290657" elapsed="0.279876"/>
+</kw>
+<arg>Discount Member</arg>
+<status status="PASS" start="2025-12-29T14:37:59.288259" elapsed="0.282654"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:38:04.573671" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:37:59.571907" elapsed="5.002623"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:37:52.162738" elapsed="12.413066"/>
+</test>
+<test id="s1-s1-t16" name="Go to payment page" line="73">
+<kw name="Validates Click Choose Payment Method" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<arg>${scrollChoosePayment}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:38:04.588616" elapsed="2.519460"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:38:07.344528" level="INFO">xpath criteria: //android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnChoosePaymentMethod" and @text="CHOOSE PAYMENT METHOD"]</msg>
+<arg>${buttonChoosePayment}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:38:07.108810" elapsed="0.236520"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:38:07.349826" level="INFO">Clicking element '//android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnChoosePaymentMethod" and @text="CHOOSE PAYMENT METHOD"]'.</msg>
+<msg time="2025-12-29T14:38:07.796131" level="INFO">xpath criteria: //android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnChoosePaymentMethod" and @text="CHOOSE PAYMENT METHOD"]</msg>
+<arg>${buttonChoosePayment}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:38:07.345980" elapsed="0.450924"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:38:04.587835" elapsed="3.209477"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:38:17.801175" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:38:07.797926" elapsed="10.006490"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:38:04.582858" elapsed="13.224527"/>
+</test>
+<test id="s1-s1-t17" name="Exact Payment" line="77">
+<kw name="Validates Click Exact Payment" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:38:18.125516" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/btnExact"]</msg>
+<arg>${buttonExactPayment}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:38:17.821710" elapsed="0.304334"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:38:18.131405" level="INFO">Clicking element '//android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/btnExact"]'.</msg>
+<msg time="2025-12-29T14:38:18.429079" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/btnExact"]</msg>
+<arg>${buttonExactPayment}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:38:18.126824" elapsed="0.302531"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:38:17.820724" elapsed="0.608857"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:38:28.432655" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:38:18.430035" elapsed="10.003798"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:38:17.815228" elapsed="10.620424"/>
+</test>
+<test id="s1-s1-t18" name="Payment" line="81">
+<kw name="Validates Click Pay Now" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:38:28.698822" level="INFO">xpath criteria: //android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnPayNow"]</msg>
+<arg>${buttonPayNow}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:38:28.447170" elapsed="0.252190"/>
+</kw>
+<kw name="Get Element Attribute" owner="AppiumLibrary">
+<msg time="2025-12-29T14:38:28.912532" level="INFO">Element '//android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnPayNow"]' attribute 'enabled' value 'true' </msg>
+<msg time="2025-12-29T14:38:28.912811" level="INFO">xpath criteria: //android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnPayNow"]</msg>
+<msg time="2025-12-29T14:38:28.913025" level="INFO">${status} = true</msg>
+<var>${status}</var>
+<arg>${buttonPayNow}</arg>
+<arg>enabled</arg>
+<doc>Returns the element attribute using the given ``attribute``, e.g. name, value, etc.</doc>
+<status status="PASS" start="2025-12-29T14:38:28.700351" elapsed="0.212759"/>
+</kw>
+<if>
+<branch type="IF" condition="'${status}' == 'true'">
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:38:28.916733" level="INFO">Clicking element '//android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnPayNow"]'.</msg>
+<msg time="2025-12-29T14:38:29.271842" level="INFO">xpath criteria: //android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnPayNow"]</msg>
+<arg>${buttonPayNow}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:38:28.914027" elapsed="0.358392"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:38:28.913403" elapsed="0.359389"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<arg>Tombol Pay Now dalam keadaan DISABLED (tidak bisa diklik).</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-12-29T14:38:29.273950" elapsed="0.000270"/>
+</kw>
+<status status="NOT RUN" start="2025-12-29T14:38:29.272977" elapsed="0.001381"/>
+</branch>
+<status status="PASS" start="2025-12-29T14:38:28.913352" elapsed="0.361261"/>
+</if>
+<status status="PASS" start="2025-12-29T14:38:28.446559" elapsed="0.828217"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:38:39.277175" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:38:29.275228" elapsed="10.002739"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:38:28.441719" elapsed="10.837456"/>
+</test>
+<test id="s1-s1-t19" name="Payment Success" line="85">
+<kw name="Validates Payment Success Page" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:38:39.519772" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.hellobill.fnblite.dev:id/tvTitle" and @text="Payment Success"]</msg>
+<arg>${pagePaymentSucess}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:38:39.297616" elapsed="0.222632"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:38:39.296776" elapsed="0.223807"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:38:49.524631" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:38:39.521244" elapsed="10.004294"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:38:39.286693" elapsed="10.240186"/>
+</test>
+<test id="s1-s1-t20" name="Print Receipt" line="89">
+<kw name="Validates Print Receipt" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:38:49.719985" level="INFO">xpath criteria: //android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnPrintReceipt"]</msg>
+<arg>${buttonPrintReceipt}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:38:49.540620" elapsed="0.179944"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:38:49.724965" level="INFO">Clicking element '//android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnPrintReceipt"]'.</msg>
+<msg time="2025-12-29T14:38:49.950802" level="INFO">xpath criteria: //android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnPrintReceipt"]</msg>
+<arg>${buttonPrintReceipt}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:38:49.721161" elapsed="0.230375"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:38:59.953705" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:38:49.952123" elapsed="10.002423"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:39:01.849060" level="INFO">xpath criteria: //android.widget.Button[@resource-id="android:id/button1" and @text="OK"]
+xpath criteria: //android.widget.Button[@resource-id="android:id/button1" and @text="OK"]
+xpath criteria: //android.widget.Button[@resource-id="android:id/button1" and @text="OK"]</msg>
+<arg>${confirmOK}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:38:59.957298" elapsed="1.892474"/>
+</kw>
+<msg time="2025-12-29T14:39:01.850362" level="INFO">${confirmPrint} = True</msg>
+<var>${confirmPrint}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${confirmOK}</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-12-29T14:38:59.955638" elapsed="1.894895"/>
+</kw>
+<if>
+<branch type="IF" condition="${confirmPrint}">
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:39:01.858287" level="INFO">Clicking element '//android.widget.Button[@resource-id="android:id/button1" and @text="OK"]'.</msg>
+<msg time="2025-12-29T14:39:02.032319" level="INFO">xpath criteria: //android.widget.Button[@resource-id="android:id/button1" and @text="OK"]</msg>
+<arg>${confirmOK}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:39:01.851661" elapsed="0.181159"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:39:01.850896" elapsed="0.182225"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<arg>Pop-up tidak muncul, lanjut ke proses selanjutnya.</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-12-29T14:39:02.033773" elapsed="0.000211"/>
+</kw>
+<status status="NOT RUN" start="2025-12-29T14:39:02.033235" elapsed="0.000858"/>
+</branch>
+<status status="PASS" start="2025-12-29T14:39:01.850814" elapsed="0.183333"/>
+</if>
+<status status="PASS" start="2025-12-29T14:38:49.539708" elapsed="12.494546"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:39:12.036009" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:39:02.034615" elapsed="10.002138"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:38:49.534369" elapsed="22.503789"/>
+</test>
+<test id="s1-s1-t21" name="Close Table" line="93">
+<kw name="Validates Close Table" owner="redources_android_fnb">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-12-29T14:39:12.269697" level="INFO">xpath criteria: //android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnCloseTable"]</msg>
+<arg>${buttonCloseTable}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-29T14:39:12.050496" elapsed="0.219856"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-12-29T14:39:12.275144" level="INFO">Clicking element '//android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnCloseTable"]'.</msg>
+<msg time="2025-12-29T14:39:13.276782" level="INFO">xpath criteria: //android.widget.Button[@resource-id="com.hellobill.fnblite.dev:id/btnCloseTable"]</msg>
+<arg>${buttonCloseTable}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-29T14:39:12.271094" elapsed="1.006427"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:39:12.049685" elapsed="1.228399"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-29T14:39:23.282138" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-29T14:39:13.278887" elapsed="10.003991"/>
+</kw>
+<status status="PASS" start="2025-12-29T14:39:12.045175" elapsed="11.238827"/>
+</test>
+<doc>Test Case Login on Homepage</doc>
+<status status="PASS" start="2025-12-29T14:33:58.959014" elapsed="324.332261"/>
+</suite>
+<status status="PASS" start="2025-12-29T14:33:58.943067" elapsed="324.353205"/>
+</suite>
+<statistics>
+<total>
+<stat pass="21" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="FirstRobotProject" id="s1" pass="21" fail="0" skip="0">FirstRobotProject</stat>
+<stat name="Android Fnb" id="s1-s1" pass="21" fail="0" skip="0">FirstRobotProject.Android Fnb</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

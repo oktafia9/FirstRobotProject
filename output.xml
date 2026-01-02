@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4 (Python 3.14.2 on darwin)" generated="2025-12-16T10:29:46.330248" rpa="false" schemaversion="5">
+<suite id="s1" name="First Test" source="/Users/oktafiasutanti/FirstRobotProject/first_test.robot">
+<test id="s1-t1" name="Simple Console Test" line="5">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Ini adalah langkah pertama dalam tes.</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-12-16T10:29:46.345186" elapsed="0.000154"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>1</arg>
+<arg>1</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2025-12-16T10:29:46.345426" elapsed="0.000118"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Tes berhasil dijalankan!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-12-16T10:29:46.345605" elapsed="0.000089"/>
+</kw>
+<status status="PASS" start="2025-12-16T10:29:46.344850" elapsed="0.000903"/>
+</test>
+<doc>Tes Robot Framework Pertama Saya.</doc>
+<status status="PASS" start="2025-12-16T10:29:46.330787" elapsed="0.015130"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="First Test" id="s1" pass="1" fail="0" skip="0">First Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
